@@ -6,7 +6,7 @@ export default function Footer() {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="bg-card/40 border-t border-border/60 pt-16 pb-12">
+    <footer className="bg-card/40 border-t border-border/60 pt-16 pb-24 md:pb-12">
       <div className="container mx-auto px-4 md:px-6">
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 md:gap-12 mb-14">
           {/* Brand Section */}

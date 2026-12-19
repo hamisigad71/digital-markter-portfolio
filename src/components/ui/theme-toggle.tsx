@@ -42,14 +42,14 @@ export function ThemeToggle({ className }: { className?: string }) {
           isDark
             ? "rotate-90 scale-0 opacity-0 absolute"
             : "rotate-0 scale-100 opacity-100"
-        } text-amber-500`}
+        } text-foreground`}
       />
       <Moon
         className={`h-[1.15rem] w-[1.15rem] transition-all duration-200 ${
           isDark
             ? "rotate-0 scale-100 opacity-100"
             : "-rotate-90 scale-0 opacity-0 absolute"
-        } text-sky-400`}
+        } text-foreground`}
       />
     </Button>
   );

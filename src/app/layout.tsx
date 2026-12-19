@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
+import BottomNav from "@/components/layout/BottomNav";
 import Loader from "@/components/layout/Loader";
 import { ThemeProvider } from "@/components/theme-provider";
 import { Toaster } from "sonner";
@@ -14,6 +15,7 @@ export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   maximumScale: 5,
+  viewportFit: "cover",
 };
 
 export const metadata: Metadata = {
@@ -65,8 +67,9 @@ export default function RootLayout({
         >
           <Loader />
           <Header />
-          <main className="flex-grow">{children}</main>
+          <main className="flex-grow pb-16 md:pb-0">{children}</main>
           <Footer />
+          <BottomNav />
           <Toaster richColors position="top-right" closeButton />
         </ThemeProvider>
       </body>

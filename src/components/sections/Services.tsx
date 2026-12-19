@@ -9,42 +9,36 @@ const services = [
     description: "High-performance, conversion-optimized landing pages designed to turn ad traffic into paying customers.",
     icon: Code2,
     badge: "Development",
-    color: "bg-blue-500/10 text-blue-600 dark:text-blue-400 border-blue-500/20",
   },
   {
     title: "Search Engine Optimization",
     description: "Technical SEO audits, keyword dominance strategies, and organic ranking boosts that drive compounding traffic.",
     icon: Search,
     badge: "Organic Growth",
-    color: "bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border-emerald-500/20",
   },
   {
     title: "Paid Advertising & SEM",
     description: "Targeted Meta, Google, and LinkedIn ad campaigns built with strict ROI monitoring and A/B tested creative.",
     icon: BarChart3,
     badge: "Paid Media",
-    color: "bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 border-indigo-500/20",
   },
   {
     title: "Social Media Growth",
     description: "Engaging cross-platform audience growth campaigns with viral content planning and active community management.",
     icon: Share2,
     badge: "Social Media",
-    color: "bg-pink-500/10 text-pink-600 dark:text-pink-400 border-pink-500/20",
   },
   {
     title: "Content Marketing & Copy",
     description: "Persuasive sales copywriting, blog authority pieces, and email sequences that nurture and close prospects.",
     icon: PenTool,
     badge: "Content",
-    color: "bg-amber-500/10 text-amber-600 dark:text-amber-400 border-amber-500/20",
   },
   {
     title: "Brand Strategy & Positioning",
     description: "Crafting distinct visual and strategic brand positioning that makes you the undeniable leader in your niche.",
     icon: Globe,
     badge: "Strategy",
-    color: "bg-purple-500/10 text-purple-600 dark:text-purple-400 border-purple-500/20",
   },
 ];
 
@@ -72,7 +66,7 @@ export default function Services() {
             >
               <CardHeader className="p-4 sm:p-6 pb-2 sm:pb-3">
                 <div className="flex items-center justify-between mb-3 sm:mb-4">
-                  <div className={`h-9 w-9 sm:h-12 sm:w-12 rounded-xl border ${service.color} flex items-center justify-center transition-transform duration-200 group-hover:scale-105`}>
+                  <div className="h-9 w-9 sm:h-12 sm:w-12 rounded-xl border bg-primary/10 text-primary border-primary/20 flex items-center justify-center transition-transform duration-200 group-hover:scale-105">
                     <service.icon className="h-4 w-4 sm:h-6 sm:w-6" />
                   </div>
                   <span className="text-[9px] sm:text-[11px] font-semibold uppercase tracking-wider text-muted-foreground/80 bg-muted/60 px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-full border border-border/40">

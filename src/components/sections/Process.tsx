@@ -8,25 +8,21 @@ const steps = [
     title: "Discovery & Audit",
     description: "Deep dive into your current digital presence, organic search visibility, and competitor benchmarks.",
     icon: Search,
-    color: "bg-blue-600 dark:bg-blue-500",
   },
   {
     title: "Strategy & Funnel Plan",
     description: "Architecting a customized roadmap focused on high-converting channels and measurable revenue KPIs.",
     icon: Lightbulb,
-    color: "bg-indigo-600 dark:bg-indigo-500",
   },
   {
     title: "Execution & Launch",
     description: "Deploying high-impact creative campaigns across SEO, targeted paid media, and social funnels.",
     icon: Zap,
-    color: "bg-emerald-600 dark:bg-emerald-500",
   },
   {
     title: "Optimization & Scaling",
     description: "Continuous multivariate testing and data iteration to lower CPA and scale your monthly return on ad spend.",
     icon: BarChart3,
-    color: "bg-purple-600 dark:bg-purple-500",
   },
 ];
 
@@ -53,7 +49,7 @@ export default function Process() {
               className="relative p-4 sm:p-7 rounded-2xl bg-card border border-border/70 hover:border-primary/40 hover:shadow-lg hover:shadow-primary/5 transition-[border-color,box-shadow,transform] duration-200 active:scale-[0.99] flex flex-col items-center text-center group"
             >
               <div className="relative mb-4 sm:mb-5">
-                <div className={`h-12 w-12 sm:h-16 sm:w-16 rounded-2xl ${step.color} text-white flex items-center justify-center shadow-md transition-transform duration-200 group-hover:scale-105`}>
+                <div className="h-12 w-12 sm:h-16 sm:w-16 rounded-2xl bg-primary text-primary-foreground flex items-center justify-center shadow-md shadow-primary/15 transition-transform duration-200 group-hover:scale-105">
                   <step.icon className="h-5 w-5 sm:h-7 sm:w-7" />
                 </div>
                 <div className="absolute -top-2.5 -right-2.5 h-6 w-6 sm:h-7 sm:w-7 rounded-full bg-background border-2 border-border flex items-center justify-center text-[10px] sm:text-xs font-mono font-bold text-foreground shadow-xs">

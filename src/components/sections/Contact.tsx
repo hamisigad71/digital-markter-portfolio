@@ -112,7 +112,7 @@ export default function Contact() {
           <div className="bg-card p-6 sm:p-10 rounded-3xl shadow-xl shadow-primary/5 border border-border/80 relative">
             {submitted ? (
               <div className="py-12 text-center space-y-4">
-                <div className="h-16 w-16 bg-emerald-500/10 text-emerald-500 border border-emerald-500/20 rounded-2xl flex items-center justify-center mx-auto">
+                <div className="h-16 w-16 bg-primary/10 text-primary border border-primary/20 rounded-2xl flex items-center justify-center mx-auto">
                   <CheckCircle2 className="h-8 w-8" />
                 </div>
                 <h3 className="text-2xl font-bold font-display text-foreground">Thank You!</h3>

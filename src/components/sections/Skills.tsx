@@ -61,9 +61,9 @@ const tools = [
 ];
 
 const certifications = [
-  { name: "Google Analytics 4", abbreviation: "GA4", color: "bg-orange-500/10 text-orange-600 dark:text-orange-400 border-orange-500/30" },
-  { name: "Google Ads", abbreviation: "G-Ads", color: "bg-blue-500/10 text-blue-600 dark:text-blue-400 border-blue-500/30" },
-  { name: "HubSpot", abbreviation: "HubS", color: "bg-rose-500/10 text-rose-600 dark:text-rose-400 border-rose-500/30" },
+  { name: "Google Analytics 4", abbreviation: "GA4", color: "bg-primary/10 text-primary border-primary/25" },
+  { name: "Google Ads", abbreviation: "G-Ads", color: "bg-primary/10 text-primary border-primary/25" },
+  { name: "HubSpot", abbreviation: "HubS", color: "bg-primary/10 text-primary border-primary/25" },
 ];
 
 export default function Skills() {

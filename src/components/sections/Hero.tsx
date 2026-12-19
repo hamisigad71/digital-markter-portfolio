@@ -33,10 +33,10 @@ export default function Hero() {
   }, []);
 
   return (
-    <section className="relative min-h-[92vh] flex items-center pt-28 md:pt-32 lg:pt-24 pb-16 overflow-hidden bg-background">
+    <section id="home" className="relative min-h-[92vh] flex items-center pt-28 md:pt-32 lg:pt-24 pb-16 overflow-hidden bg-background">
       {/* Subtle Background Lighting Gradients */}
       <div className="absolute top-0 right-0 -translate-y-1/3 translate-x-1/4 w-[500px] h-[500px] bg-primary/10 rounded-full blur-[120px] pointer-events-none" />
-      <div className="absolute bottom-10 left-0 -translate-x-1/4 w-[450px] h-[450px] bg-sky-500/5 rounded-full blur-[100px] pointer-events-none" />
+      <div className="absolute bottom-10 left-0 -translate-x-1/4 w-[450px] h-[450px] bg-primary/5 rounded-full blur-[100px] pointer-events-none" />
 
       <div className="container mx-auto px-4 md:px-6 grid lg:grid-cols-2 gap-12 lg:gap-16 items-center relative z-10">
         {/* Left Column Content */}
@@ -123,7 +123,7 @@ export default function Hero() {
           
           {/* Growth Callout Card */}
           <div className="absolute -bottom-4 left-4 sm:-bottom-6 sm:-left-6 z-20 bg-card/95 backdrop-blur-md p-4 sm:p-5 rounded-2xl shadow-xl border border-border/80 flex items-center space-x-3.5 transition-transform duration-200 hover:scale-105">
-            <div className="h-11 w-11 rounded-xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-600 dark:text-emerald-400 shrink-0">
+            <div className="h-11 w-11 rounded-xl bg-primary/10 border border-primary/20 flex items-center justify-center text-primary shrink-0">
               <TrendingUp className="h-5 w-5" />
             </div>
             <div>
@@ -134,7 +134,7 @@ export default function Hero() {
 
           {/* Top-Right Badge */}
           <div className="absolute -top-3 right-4 sm:-top-5 sm:-right-4 z-20 bg-card/95 backdrop-blur-md px-4 py-2.5 rounded-2xl shadow-lg border border-border/80 flex items-center space-x-2 transition-transform duration-200 hover:scale-105">
-            <Award className="h-4 w-4 text-amber-500" />
+            <Award className="h-4 w-4 text-primary" />
             <span className="text-xs font-bold text-foreground">Marketer & Graphic Designer</span>
           </div>
         </div>

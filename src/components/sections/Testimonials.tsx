@@ -74,7 +74,7 @@ export default function Testimonials() {
             </p>
           </div>
           <div className="hidden sm:inline-flex items-center gap-3 px-5 py-2.5 rounded-full bg-card border border-border/80 shadow-xs">
-            <span className="flex text-amber-500">★★★★★</span>
+            <span className="flex text-primary">★★★★★</span>
             <p className="text-xs font-bold text-foreground">4.9/5 Average Client Satisfaction</p>
           </div>
         </div>
@@ -89,7 +89,7 @@ export default function Testimonials() {
               <div>
                 <div className="flex gap-1 mb-4">
                   {[...Array(testimonial.rating)].map((_, i) => (
-                    <Star key={i} className="h-4 w-4 fill-amber-400 text-amber-400" />
+                    <Star key={i} className="h-4 w-4 fill-primary text-primary" />
                   ))}
                 </div>
                 <p className="text-sm sm:text-base text-foreground font-medium leading-relaxed mb-6 italic">
